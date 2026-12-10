@@ -40,4 +40,4 @@ A full-featured E-Commerce Backend API built with **NestJS**, **Prisma**, and **
 
 - **API Base URL**: `http://localhost:3000`
 - **Swagger API Docs**: `http://localhost:3000/api/docs`
-- **API Healthcheck**: `http://localhost:3000/api/health`
+-- **API Healthcheck**: `http://localhost:3000/api/health`
